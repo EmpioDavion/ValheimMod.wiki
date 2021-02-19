@@ -277,7 +277,7 @@ This class contains the data shared between all instances of a type of [http://v
 </tr>
 <tr>
 <td>m_itemType</td>
-<td><a href="ItemDrop.ItemData.ItemType>ItemDrop.ItemData.ItemType</a></td>
+<td><a href="ItemDrop.ItemData.ItemType">ItemDrop.ItemData.ItemType</a></td>
 <td></td>
 </tr>
 <tr>
