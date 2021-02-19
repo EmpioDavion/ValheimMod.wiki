@@ -1,7 +1,7 @@
 # ItemDrop.ItemData.SharedData
 
 ## Variables
-This class contains the data shared between all instances of a type of [http://valheim-modding.wikidot.com/itemdrop-itemdata ItemDrop.ItemData]. It functions as a definition for the properties of a type of item.
+This class contains the data shared between all instances of a type of <a href="ItemDrop.ItemData">ItemDrop.ItemData</a>. It functions as a definition for the properties of a type of item.
 
 ## Variables
 <table>
