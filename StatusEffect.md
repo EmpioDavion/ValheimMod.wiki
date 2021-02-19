@@ -1,7 +1,3 @@
-# StatusEffect
-
-
-## Description:
 Buffs or debuffs that are applied to characters, such as poison, rested, wet, burning, etc. 
 
 ## Variables
