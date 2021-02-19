@@ -1,5 +1,3 @@
-# ItemDrop
-
 The 3D instance of an item that is dropped in the world.
 
 ## Variables
