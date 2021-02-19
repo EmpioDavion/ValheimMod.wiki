@@ -40,6 +40,6 @@ Defines a list of ingredients and a product to make with them.
 <tr>
 <td>m_resources</td>
 <td><a href="Piece.Requirement">Piece.Requirement</a>[]</td>
-<td></td>
+<td>The list of requirements to craft the recipe.</td>
 </tr>
 </table>
