@@ -21,7 +21,7 @@ The 3D instance of an item that is dropped in the world.
 </tr>
 <tr>
 <td>m_itemData</td>
-<td><a href="../ItemDrop.ItemData">ItemDrop.ItemData</a></td>
+<td><a href="ItemDrop.ItemData">ItemDrop.ItemData</a></td>
 <td>Contains the information/functionality for the item when in a creature/player inventory.</td>
 </tr>
 </table>
