@@ -10,7 +10,7 @@ Defines a list of ingredients and a product to make with them.
 <tr>
 <td>m_amount</td>
 <td>int</td>
-<td></td>
+<td>The amount of the product item that is created each craft.</td>
 </tr>
 <tr>
 <td>m_craftingStation</td>
@@ -35,7 +35,7 @@ Defines a list of ingredients and a product to make with them.
 <tr>
 <td>m_repairStation</td>
 <td><a href="CraftingStation">CraftingStation</a></td>
-<td>The crafting station that is required to repair the recipe product.</td>
+<td>The crafting station that is required to repair or upgrade the recipe product.</td>
 </tr>
 <tr>
 <td>m_resources</td>
