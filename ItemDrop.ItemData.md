@@ -1,5 +1,3 @@
-# ItemDrop.ItemData
-
 The instance of an item in the inventory of a creature/player. The item will be contained in an <a href="ItemDrop">ItemDrop</a> when the item is dropped out of the inventory.
 
 ## Variables
